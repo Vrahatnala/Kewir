@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Findfit - Find Your Sports Partner Instantly</title>
+    <meta name="description" content="Findfit is a social platform helping you find sports partners, local sparring opponents, and communities based on city, sport type, and schedule." />
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-icon">🔥</span> Findfit
+        </div>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#event">Event</a>
+          <a href="#friends">Friends</a>
+          <a href="#pricing">Pro</a>
+          <a href="#community">Community</a>
+          <a href="#profile">Profile</a>
+        </div>
+        <div class="nav-actions">
+          <button class="btn-ghost">Log In</button>
+          <button class="btn-primary">Get Started</button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Top Ad Banner -->
+    <div class="top-ad-banner" id="topAdBanner">
+      <div class="ad-content">
+        <span class="ad-badge-small">Sponsored Event</span>
+        <span>⚡ <strong>Gor Jaya Futsal</strong> is offering 50% Off court rentals this weekend!</span>
+        <a href="#">Book Your Court Now</a>
+      </div>
+      <button class="ad-close" id="closeAdBtn" aria-label="Close Ad">&times;</button>
+    </div>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+      <div class="hero-bg-gradient"></div>
+      <div class="hero-content">
+        <div class="badge">🚀 The #1 Sports Matching Platform</div>
+        <h1 class="hero-title">
+          Stop Excuses.<br>Start <span class="text-gradient">Sweating.</span>
+        </h1>
+        <p class="hero-subtitle">
+          Find sports partners, sparring opponents, and active communities in your city instantly. Sync schedules and match based on the sports you love.
+        </p>
+        <div class="hero-buttons">
+          <button class="btn-primary btn-lg">Find a Match Now</button>
+          <button class="btn-secondary btn-lg">Explore Communities</button>
+        </div>
+        
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3>50K+</h3>
+            <p>Active Users</p>
+          </div>
+          <div class="stat-item">
+            <h3>120+</h3>
+            <p>Cities</p>
+          </div>
+          <div class="stat-item">
+            <h3>25+</h3>
+            <p>Sports</p>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrapper">
+        <div class="hero-mockup glass-panel">
+          <div class="mockup-header">
+            <span>Findfit Matching</span>
+            <div class="dots"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+          </div>
+          <div class="mockup-body">
+            <div class="profile-card">
+              <div class="profile-avatar">🏀</div>
+              <div class="profile-info">
+                <h4>Alex Johnson</h4>
+                <p>📍 Jakarta • 🕒 Weekend Mornings</p>
+                <div class="tags">
+                  <span class="tag">Basketball</span>
+                  <span class="tag">Sparring</span>
+                </div>
+              </div>
+              <button class="btn-match">Match</button>
+            </div>
+            <div class="profile-card mt-3">
+              <div class="profile-avatar">🎾</div>
+              <div class="profile-info">
+                <h4>Sarah Connor</h4>
+                <p>📍 Bandung • 🕒 Weekday Evenings</p>
+                <div class="tags">
+                  <span class="tag">Tennis</span>
+                  <span class="tag">Rally</span>
+                </div>
+              </div>
+              <button class="btn-match matched">Matched!</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+      <div class="section-header">
+        <h2 class="section-title">Built for the <span class="text-gradient">Active</span> You</h2>
+        <p class="section-subtitle">Everything you need to build your sports circle.</p>
+      </div>
+      
+      <div class="features-grid">
+        <div class="feature-card glass-panel fade-in-up">
+          <div class="feature-icon">🎯</div>
+          <h3>Smart Matching</h3>
+          <p>Find partners based on city, sport type, and available schedule without relying on GPS radius.</p>
+        </div>
+        <div class="feature-card glass-panel fade-in-up" style="transition-delay: 0.1s">
+          <div class="feature-icon">🔍</div>
+          <h3>Direct Search</h3>
+          <p>Already know who you are looking for? Add friends directly via username with zero match limits.</p>
+        </div>
+        <div class="feature-card glass-panel fade-in-up" style="transition-delay: 0.2s">
+          <div class="feature-icon">💬</div>
+          <h3>In-App Chat</h3>
+          <p>Temporary chats for new matches and permanent lists for your sports buddies. Coordinate instantly.</p>
+        </div>
+        <div class="feature-card glass-panel fade-in-up" style="transition-delay: 0.3s">
+          <div class="feature-icon">🏟️</div>
+          <h3>Community Hub</h3>
+          <p>Join local sports groups or create your own exclusive community with Findfit Pro.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+      <div class="section-header">
+        <h2 class="section-title">How Findfit Works</h2>
+      </div>
+      <div class="steps-container">
+        <div class="step glass-panel fade-in-left">
+          <div class="step-number">01</div>
+          <h3>Set Your Profile</h3>
+          <p>Input your location, preferred sports, physical stats, and free time.</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step glass-panel fade-in-left" style="transition-delay: 0.2s">
+          <div class="step-number">02</div>
+          <h3>Discover Matches</h3>
+          <p>Swipe through profiles that fit your criteria and send a match request.</p>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step glass-panel fade-in-left" style="transition-delay: 0.4s">
+          <div class="step-number">03</div>
+          <h3>Chat & Play</h3>
+          <p>Once accepted, a temporary chat opens. Meet up, sweat, and add them as a friend!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+      <div class="section-header">
+        <h2 class="section-title">Elevate Your Game with <span class="text-gradient">PRO</span></h2>
+        <p class="section-subtitle">Unlock unlimited potential and exclusive community features.</p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Regular Plan -->
+        <div class="pricing-card glass-panel fade-in-up">
+          <div class="pricing-header">
+            <h3>Reguler</h3>
+            <div class="price">Free</div>
+            <p>Perfect for getting started</p>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="check">✓</i> Basic Profile Setup</li>
+            <li><i class="check">✓</i> 3 Matches per Month</li>
+            <li><i class="check">✓</i> Unlimited Direct Search</li>
+            <li><i class="check">✓</i> Join Communities</li>
+            <li><i class="check">✓</i> In-App Chat</li>
+          </ul>
+          <button class="btn-ghost btn-full mt-auto">Current Plan</button>
+        </div>
+
+        <!-- Pro Plan -->
+        <div class="pricing-card pro glass-panel fade-in-up" style="transition-delay: 0.2s">
+          <div class="pro-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Findfit Pro</h3>
+            <div class="price">Rp 24k<span>/mo</span></div>
+            <p>Save more with 3-mo & Annual plans</p>
+          </div>
+          <ul class="pricing-features">
+            <li><i class="check">✓</i> Everything in Reguler</li>
+            <li><i class="check">✓</i> <strong>Unlimited</strong> Matches</li>
+            <li><i class="check">✓</i> Create & Manage Communities</li>
+            <li><i class="check">✓</i> Pro Verified Badge</li>
+            <li><i class="check">✓</i> Priority Support</li>
+          </ul>
+          <button class="btn-primary btn-full mt-auto">Upgrade to Pro</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- B2B Advertiser Section -->
+    <section class="b2b-section" id="community">
+      <div class="b2b-content glass-panel">
+        <div class="b2b-text">
+          <h2>Own a Venue or Organize Events?</h2>
+          <p>Reach thousands of local sports enthusiasts. Place targeted ads on our homescreen and event pages to boost your bookings.</p>
+          <button class="btn-secondary">Partner With Us</button>
+        </div>
+        <div class="b2b-graphic">
+          <div class="ad-mockup">
+            <div class="ad-badge">Ad</div>
+            <h4>Gor Jaya Futsal ⚽</h4>
+            <p>Promo 50% Off this weekend!</p>
+            <button class="btn-primary btn-sm mt-2">Book Now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🔥 Findfit</h3>
+          <p>Your ultimate sports networking platform. Never play alone again.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Platform</h4>
+          <a href="#">Explore</a>
+          <a href="#">Pricing</a>
+          <a href="#">Communities</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <a href="#">Terms of Service</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Findfit. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
